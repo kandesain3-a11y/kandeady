@@ -1,0 +1,74 @@
+{
+  "entities": {
+    "products": {
+      "title": "Product",
+      "description": "CCTV products and packages",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "categoryId": { "type": "string" },
+        "image": { "type": "string" },
+        "specs": { "type": "string" },
+        "packageContent": { "type": "string" }
+      },
+      "required": ["id", "name", "categoryId", "image"]
+    },
+    "categories": {
+      "title": "Category",
+      "description": "Product categories",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "description": { "type": "string" }
+      },
+      "required": ["id", "name"]
+    },
+    "serviceRequests": {
+      "title": "Service Request",
+      "description": "CCTV service and installation requests",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "customerName": { "type": "string" },
+        "whatsapp": { "type": "string" },
+        "address": { "type": "string" },
+        "serviceType": { "type": "string" },
+        "description": { "type": "string" },
+        "status": { "type": "string", "enum": ["pending", "in-progress", "completed"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["customerName", "whatsapp", "serviceType", "status"]
+    },
+    "users": {
+      "title": "User",
+      "description": "User profiles and roles",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "role": { "type": "string", "enum": ["admin", "user"] }
+      },
+      "required": ["uid", "email", "role"]
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": "products",
+      "description": "CCTV products"
+    },
+    "/categories/{categoryId}": {
+      "schema": "categories",
+      "description": "Product categories"
+    },
+    "/serviceRequests/{requestId}": {
+      "schema": "serviceRequests",
+      "description": "Customer service requests"
+    },
+    "/users/{userId}": {
+      "schema": "users",
+      "description": "User profile data"
+    }
+  }
+}

@@ -1,11 +1,28 @@
-<div align="center">
+# WIN CCTV Catalog - Panduan Penggunaan
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Website ini adalah katalog modern untuk toko WIN CCTV yang terintegrasi dengan WhatsApp dan Google Sheets.
 
-  <h1>Built with AI Studio</h2>
+## Fitur Utama
+- **Landing Page**: Pilihan akses Cepat (Buka Toko) atau Panel Admin.
+- **Katalog Produk**: Pencarian live, filter kategori, dan detail produk.
+- **Layanan**: Form pengajuan servis/instalasi yang langsung terhubung ke WhatsApp Admin.
+- **Admin Panel**: Kelola produk, lihat daftar layanan, dan cetak Surat Jalan PDF.
+- **Responsive**: Tampilan optimal di PC (Windows Style) maupun Smartphone (App Style).
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Cara Menghubungkan ke Google Sheets
+1. Buka file `google-apps-script.gs` di folder root project ini.
+2. Ikuti petunjuk di bagian atas file tersebut untuk setup di Google Apps Script.
+3. Setelah mendapatkan **URL Web App**, Anda dapat menggunakannya di aplikasi React ini (pada file `src/services/googleSheets.ts` - perlu dibuat).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Login Admin
+- **Username**: Admin
+- **Password**: Win2026
 
-</div>
+## Detail Teknis
+- **Frontend**: React 19, Vite, Tailwind CSS 4.
+- **Icons**: Lucide React.
+- **Animations**: Motion (Framer Motion).
+- **PDF**: jsPDF.
+
+---
+Dibuat dengan ❤️ untuk WIN CCTV.
